@@ -7,4 +7,8 @@
 3. Tworzymy plik żródłowy c. Importujemy nasz wygenerowany header.
 4. Implementujemy metody (np `JNIEXPORT void JNICALL Java_Hello_sayHello (JNIEnv *env, jobject obj)` )
 5. Tworzymy biblioteke libnazwa.so za pomocą polecenia `g++ -o libhello.so -I/opt/java/jdk1.8.0_65/include/ -fPIC -shared -lc hello.c` .
-6. Odpalamy naszą klasę javy z parametrem `-Djava.library.path= sciezka_do_lib`.
+6. Odpalamy naszą klasę javy z parametrem `-Djava.library.path= sciezka_do_lib`
+
+## Skrypt do kompilowania żródeł C/C++
+
+* dla żródeł C - compileC.sh z nazwą pliku w parametrze np. `compileC.sh hello`
