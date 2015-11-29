@@ -12,3 +12,4 @@
 ## Skrypt do kompilowania żródeł C/C++
 
 * dla żródeł C - compileC.sh z nazwą pliku w parametrze np. `compileC.sh hello`
+* dla żródeł C++ - compileCPP.sh z nazwą pliku w parametrze np. `compileCPP.sh hello`
