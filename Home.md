@@ -13,3 +13,7 @@
 
 * dla żródeł C - compileC.sh z nazwą pliku w parametrze np. `compileC.sh hello`
 * dla żródeł C++ - compileCPP.sh z nazwą pliku w parametrze np. `compileCPP.sh hello`
+
+## Ważne flagi JVM
+
+* -Djava.compiler=NONE - flaga ustawia JIT compiler (NONE - brak kompilatora)
