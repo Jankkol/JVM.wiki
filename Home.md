@@ -16,4 +16,5 @@
 
 ## Ważne flagi JVM
 
+* -XX:+PrintFlagsFinal - wyświetla wszystkie flagi jvm(bez eksperymentalnych)
 * -Djava.compiler=NONE - flaga ustawia JIT compiler (NONE - brak kompilatora)
